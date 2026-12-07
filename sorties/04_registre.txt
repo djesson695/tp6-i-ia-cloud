@@ -1,0 +1,15 @@
+dermascan-tabulaire v1 -> production (run reference-g42, valide par Djessim Djabou) ; repli : aucune
+dermascan-tabulaire v2 -> production (run variante-g42, valide par Djessim Djabou) ; repli : 1
+--- verifier_chaine sur le modele retenu
+registre : dermascan-tabulaire v2, valide par Djessim Djabou, repli 1
+OK  fichier servi = version promue     c1f565d454cfaa6c
+run : variante-g42  graine 42  PR-AUC 0.0834
+OK  artefact du run = fichier servi    c1f565d454cfaa6c
+OK  manifeste du run = manifeste local ad8eda0d558f4499
+OK  donnees du manifeste = donnees locales 536e8208cfb3502b
+commit du code qui a produit les donnees : hors-git
+code de sortie : 0
+--- verifier_chaine sur l'autre fichier
+registre : dermascan-tabulaire v2, valide par Djessim Djabou, repli 1
+KO  fichier servi = version promue     601921d35b72b793  (attendu c1f565d454cfaa6c)
+code de sortie : 1

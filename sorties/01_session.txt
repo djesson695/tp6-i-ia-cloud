@@ -1,0 +1,4 @@
+graine 42 : 301,005 / 100,054 lignes, 130 positifs en test, intersection vide
+graine 7 : 299,064 / 101,995 lignes, 108 positifs en test, intersection vide
+manifeste : donnees/manifeste.json  sha256 ad8eda0d558f
+reference-g42  PR-AUC 0.0505  precision@90% 0.0041  seuil 0.2850  27 s  run 2c31a00cc82345119ac6932d69204d78

@@ -1,0 +1,13 @@
+=== avant import
+reference-g42 | metriques lisibles: ['duree_entrainement_s', 'pr_auc', 'precision_au_seuil', 'rappel_au_seuil', 'seuil']
+  artifact_uri: session/suivi/artefacts/2c31a00cc82345119ac6932d69204d78/artifacts
+  artefacts: aucun (dossier introuvable)
+=== importer_suivi.py
+experiments.artifact_location : 1 ligne(s) session/suivi/artefacts -> poste/suivi/artefacts
+runs.artifact_uri : 1 ligne(s) session/suivi/artefacts -> poste/suivi/artefacts
+model_versions.source : 0 ligne(s) session/suivi/artefacts -> poste/suivi/artefacts
+model_versions.storage_location : 0 ligne(s) session/suivi/artefacts -> poste/suivi/artefacts
+=== apres import
+reference-g42 | metriques lisibles: ['duree_entrainement_s', 'pr_auc', 'precision_au_seuil', 'rappel_au_seuil', 'seuil']
+  artifact_uri: poste/suivi/artefacts/2c31a00cc82345119ac6932d69204d78/artifacts
+  artefacts: ['model/modele.joblib', 'model/modele_meta.json']
